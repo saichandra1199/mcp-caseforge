@@ -1,3 +1,3 @@
-exclude conversation.md
-exclude package_info.md
-exclude launch_checklist.md
+# Exclude personal continuation and publishing notes from source archives.
+# Public user and contributor guides under docs/ are intentionally included.
+global-exclude conversation.md central.md package_info.md launch_checklist.md

@@ -1,12 +1,16 @@
 # MCP Caseforge — implementation plan
 
+Historical implementation plan. For current priorities see
+[the roadmap](roadmap.md); for the current repository layout see
+[development](development.md).
+
 ## Context
 Developers repeatedly hand-write test inputs for MCP tools, particularly optional
 field combinations and invalid inputs. Generate reviewable, deterministic fixtures
 from a `tools/list` snapshot without running any tools.
 
 ## Project location
-`/home/sainerella/Documents/AI_Projects/py-package/`
+Repository root (this historical plan lives in `docs/plan.md`).
 
 ## Structure
 ```

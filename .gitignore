@@ -5,9 +5,12 @@ __pycache__/
 .venv/
 dist/
 build/
-/conversation.md
-/package_info.md
-/launch_checklist.md
+
+# Keep personal working notes private; the remaining docs/ guides are public.
+**/conversation.md
+**/central.md
+**/package_info.md
+**/launch_checklist.md
 
 # Local assistant and cloud configuration; do not publish by default.
 /.agents/

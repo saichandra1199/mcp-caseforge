@@ -123,12 +123,16 @@ for the full format and `pytest` example.
 
 | Start here | What you will find |
 | --- | --- |
+| [Learn by doing](https://github.com/saichandra1199/mcp-caseforge/blob/main/docs/learning-path.md) | Guided local setup, first fixture, schema-drift experiment, success checks, and troubleshooting. |
+| [Build a practice package](https://github.com/saichandra1199/mcp-caseforge/blob/main/docs/package-from-scratch.md) | Create, test, build, and install a tiny package safely in `/tmp`, without publishing. |
+| [How it works](https://github.com/saichandra1199/mcp-caseforge/blob/main/docs/architecture.md) | Follow a saved listing through the CLI, generator, fixtures, tests, and build. |
 | [Getting started](https://github.com/saichandra1199/mcp-caseforge/blob/main/docs/getting-started.md) | Install options, your first tool listing, and a walkthrough with the repository examples. |
 | [CLI and fixtures](https://github.com/saichandra1199/mcp-caseforge/blob/main/docs/cli-and-fixtures.md) | Commands, options, fixture format, classification and schema-drift checks. |
 | [Python API and pytest](https://github.com/saichandra1199/mcp-caseforge/blob/main/docs/python-api.md) | Library functions and an offline per-case pytest pattern. |
 | [Scope and safety](https://github.com/saichandra1199/mcp-caseforge/blob/main/docs/scope-and-safety.md) | Supported generation, date-rule review candidates, limitations, and safeguards. |
 | [Development](https://github.com/saichandra1199/mcp-caseforge/blob/main/docs/development.md) | Repository layout, local tests/builds, and contribution workflow. |
-| [Roadmap](https://github.com/saichandra1199/mcp-caseforge/blob/main/roadmap.md) | Shipped features, next priorities, and non-goals. |
+| [Maintainer guide](https://github.com/saichandra1199/mcp-caseforge/blob/main/docs/maintainer-guide.md) | Repository upkeep, contributor triage, security, CI, and release routines. |
+| [Roadmap](https://github.com/saichandra1199/mcp-caseforge/blob/main/docs/roadmap.md) | Shipped features, next priorities, and non-goals. |
 
 `docs/` and `examples/` live in the public GitHub repository; they are not
 fetched automatically when you install the package from PyPI. The examples

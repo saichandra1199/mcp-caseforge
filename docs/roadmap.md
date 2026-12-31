@@ -35,7 +35,7 @@ candidates for human review—not proof of correct business behavior.
 
 ### P0 — Keep the first release understandable and dependable
 
-- [ ] Review, commit, and publish the new README, `docs/`, and contributing
+- [x] Review, commit, and publish the new README, `docs/`, and contributing
   guide to GitHub. The PyPI page for `0.1.0` will continue to show the README
   captured at upload; a documentation-only GitHub commit does not replace an
   already-published PyPI release.

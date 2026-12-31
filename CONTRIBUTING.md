@@ -21,7 +21,7 @@ descriptions. If unsure, describe the schema rather than attaching it.
 ## Submit a change
 
 1. Discuss larger features in an issue before building them; see the
-   [roadmap](roadmap.md) for current priorities and non-goals.
+   [roadmap](docs/roadmap.md) for current priorities and non-goals.
 2. Fork and clone the repository, then make a focused branch.
 3. Follow [development setup and checks](docs/development.md).
 4. Add or update tests and relevant documentation for behavior changes.

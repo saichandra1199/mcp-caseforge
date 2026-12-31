@@ -30,3 +30,11 @@ where = ["src"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["src"]
+
+[project.urls]
+Homepage = "https://github.com/saichandra1199/mcp-caseforge"
+Repository = "https://github.com/saichandra1199/mcp-caseforge"
+Issues = "https://github.com/saichandra1199/mcp-caseforge/issues"
+
+
+

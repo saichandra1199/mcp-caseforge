@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+dist/
+build/
+/conversation.md
+/package_info.md
+/launch_checklist.md
+
+# Local assistant and cloud configuration; do not publish by default.
+/.agents/
+/.aws/
+/.claude/
+/.codex/

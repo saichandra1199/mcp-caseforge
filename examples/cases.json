@@ -1,0 +1,114 @@
+{
+  "format_version": 1,
+  "cases": [
+    {
+      "id": "find_orders:001",
+      "tool": "find_orders",
+      "expected": "schema_valid",
+      "reason": "required fields",
+      "arguments": {
+        "customer_id": "x",
+        "start_date": "2026-01-01",
+        "end_date": "2026-01-02"
+      }
+    },
+    {
+      "id": "find_orders:002",
+      "tool": "find_orders",
+      "expected": "review",
+      "reason": "Prose rule candidate: end_date must be after start_date",
+      "arguments": {
+        "customer_id": "x",
+        "start_date": "2026-01-02",
+        "end_date": "2026-01-01"
+      }
+    },
+    {
+      "id": "find_orders:003",
+      "tool": "find_orders",
+      "expected": "schema_invalid",
+      "reason": "missing required field: customer_id",
+      "arguments": {
+        "start_date": "2026-01-01",
+        "end_date": "2026-01-02"
+      }
+    },
+    {
+      "id": "find_orders:004",
+      "tool": "find_orders",
+      "expected": "schema_invalid",
+      "reason": "missing required field: end_date",
+      "arguments": {
+        "customer_id": "x",
+        "start_date": "2026-01-01"
+      }
+    },
+    {
+      "id": "find_orders:005",
+      "tool": "find_orders",
+      "expected": "schema_invalid",
+      "reason": "missing required field: start_date",
+      "arguments": {
+        "customer_id": "x",
+        "end_date": "2026-01-02"
+      }
+    },
+    {
+      "id": "find_orders:006",
+      "tool": "find_orders",
+      "expected": "schema_invalid",
+      "reason": "invalid field: customer_id",
+      "arguments": {
+        "customer_id": null,
+        "start_date": "2026-01-01",
+        "end_date": "2026-01-02"
+      }
+    },
+    {
+      "id": "find_orders:007",
+      "tool": "find_orders",
+      "expected": "schema_invalid",
+      "reason": "invalid field: end_date",
+      "arguments": {
+        "customer_id": "x",
+        "start_date": "2026-01-01",
+        "end_date": null
+      }
+    },
+    {
+      "id": "find_orders:008",
+      "tool": "find_orders",
+      "expected": "schema_invalid",
+      "reason": "invalid field: start_date",
+      "arguments": {
+        "customer_id": "x",
+        "start_date": null,
+        "end_date": "2026-01-02"
+      }
+    },
+    {
+      "id": "find_orders:009",
+      "tool": "find_orders",
+      "expected": "schema_invalid",
+      "reason": "invalid field: status",
+      "arguments": {
+        "customer_id": "x",
+        "start_date": "2026-01-01",
+        "end_date": "2026-01-02",
+        "status": null
+      }
+    },
+    {
+      "id": "find_orders:010",
+      "tool": "find_orders",
+      "expected": "schema_valid",
+      "reason": "optional field: status",
+      "arguments": {
+        "customer_id": "x",
+        "start_date": "2026-01-01",
+        "end_date": "2026-01-02",
+        "status": "open"
+      }
+    }
+  ]
+}

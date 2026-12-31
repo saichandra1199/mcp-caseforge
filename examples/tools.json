@@ -1,0 +1,19 @@
+{
+  "tools": [
+    {
+      "name": "find_orders",
+      "description": "Search for orders. end_date must be after start_date.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "customer_id": {"type": "string", "minLength": 1},
+          "start_date": {"type": "string", "format": "date"},
+          "end_date": {"type": "string", "format": "date"},
+          "status": {"type": "string", "enum": ["open", "closed"]}
+        },
+        "required": ["customer_id", "start_date", "end_date"],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

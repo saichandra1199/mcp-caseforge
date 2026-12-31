@@ -40,8 +40,8 @@ candidates for human review—not proof of correct business behavior.
   captured at upload; a documentation-only GitHub commit does not replace an
   already-published PyPI release.
 - [ ] Confirm the GitHub Release page for `v0.1.0` is **Published**, not Draft.
-- [ ] Decide whether `uv.lock` belongs in the repository for contributor
-  reproducibility; commit it deliberately or add it to `.gitignore`.
+- [ ] Decide whether CI should validate the tracked `uv.lock` or continue
+  installing directly from `pyproject.toml` with pip; document the choice.
 - [ ] Check the existing GitHub Actions run and resolve any failures. The
   workflow is configured to test Python 3.10–3.13 and build/check the package;
   it does not publish releases.

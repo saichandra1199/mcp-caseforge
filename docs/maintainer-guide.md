@@ -8,20 +8,22 @@ need to complete everything before inviting contributors. Start with the
 
 ## Current project snapshot
 
-As of the initial public `0.1.0` release:
+Current known project state (December 31, 2026):
 
 - The package is on PyPI and has a `v0.1.0` GitHub tag/release.
-- `main` contains the README, contributing guide, five user/developer guides,
-  and roadmap.
+- `main` contains public user, beginner, development, and maintainer guides
+  under `docs/`; the user's `central.md` is local-only.
 - CI is configured to test and build the package on a Python-version matrix;
-  check the Actions tab to confirm runs are green.
+  the user confirmed that Actions run `52978183893` for commit `04ffb32`
+  succeeded. Check GitHub for any newer run before relying on this.
 - `CONTRIBUTING.md` exists, but GitHub issue/PR templates and `SECURITY.md`
   may still be useful additions.
-- `uv.lock` is local and untracked. Decide intentionally whether to commit it
-  for development reproducibility or ignore it.
+- `uv.lock` is tracked at `04ffb32`; the current CI installs dependencies
+  using pip from `pyproject.toml` and does not consume the lockfile.
 
-Repository settings and the latest Actions run are not verified by this
-document. Check them on GitHub rather than assuming they are configured.
+Repository security settings, issue status, release Published/Draft state,
+and any CI run later than `52978183893` are not verified here. Check GitHub
+directly rather than inferring those states from the docs or old screenshots.
 
 ## Your first independent maintenance pass
 
@@ -29,9 +31,9 @@ This is the order to follow when returning to the project after a break.
 It avoids accidentally mixing a documentation change with a package release:
 
 1. From the local repo root, run `git status --short --branch`. Identify
-   already-modified/untracked work **before** starting a new issue. If this
-   checkout still has the docs reorganization and untracked `uv.lock`, keep
-   them separate and make a conscious lockfile decision.
+   already-modified/untracked work **before** starting a new issue.
+   If `uv.lock` changes, review its dependency diff; the current CI does not
+   validate the tracked lockfile.
 2. Read the [roadmap](roadmap.md), new issues, PRs, and the Actions page.
    Check the actual run for the branch you plan to merge; a configured
    workflow is not evidence it passed.
@@ -90,19 +92,22 @@ documenting the support policy.
 
 ### 3. Choose what to do with `uv.lock`
 
-`uv.lock` is currently untracked. It does not affect users installing
-`mcp-caseforge` from PyPI, but it can make a uv-managed development environment
-more reproducible.
+`uv.lock` is tracked. It does not affect users installing `mcp-caseforge`
+from PyPI; it records resolved dependencies for uv-managed development. The
+current GitHub Actions workflow installs from `pyproject.toml` using pip and
+does not use this lockfile.
 
-Choose one:
+Current options:
 
-- **Commit it for maintainer/CI reproducibility.** Then use uv consistently
-  for project setup and CI, and have CI fail if the lockfile is out of date.
-- **Ignore it.** Keep CI's current `pyproject.toml`-based install and do not
-  accidentally stage the local lockfile.
+- **Keep it tracked.** Update intentionally when project dependency metadata
+  changes; consider a uv-based CI validation if maintainers want CI to check
+  it.
+- **Stop tracking it only by an explicit project decision.** Document that
+  decision and adjust contributor instructions instead of deleting a local
+  file accidentally.
 
-Do not add it just because `git status` shows it. Make the decision, adjust
-`.gitignore` or CI as appropriate, and review the staged files. See uv's
+Do not regenerate or change the lockfile without reviewing the dependency
+diff. See uv's
 [project and lockfile documentation](https://docs.astral.sh/uv/concepts/projects/).
 
 ### 4. Make the first contributor tasks easy to find
@@ -322,7 +327,8 @@ communication is more useful than promising rapid answers.
 
 1. Verify the latest GitHub Actions workflow is green and the `v0.1.0`
    release is published.
-2. Decide whether to track or ignore `uv.lock`.
+2. Decide whether CI should validate tracked `uv.lock` (the current workflow
+   does not use it).
 3. Add short issue forms and a PR template; create only a few clear
    contributor tasks.
 4. Add `SECURITY.md` and enable private vulnerability reporting.
